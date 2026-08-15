@@ -1,0 +1,7 @@
+{
+  "name": "CLARA — About & Architecture Experience",
+  "description": "An immersive, cinematic interactive experience showcasing CLARA, the AI-powered institutional virtual receptionist and staff management platform.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
