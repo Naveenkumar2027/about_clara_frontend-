@@ -427,6 +427,98 @@ export const QUERY_SIMULATIONS: QuerySimulation[] = [
   }
 ];
 
+export interface ProjectGuide {
+  name: string;
+  role: string;
+  department: string;
+  institution: string;
+  description: string;
+  quote: string;
+  avatarSeed: string;
+}
+
+export interface CreatorMember {
+  id: string;
+  name: string;
+  role: string;
+  specialization: string[];
+  bio: string;
+  avatarSeed: string;
+  github?: string;
+  linkedin?: string;
+  email?: string;
+}
+
+export const CREATORS_FIVE: CreatorMember[] = [
+  {
+    id: 'c1',
+    name: 'A N AASHUTHOSH',
+    role: 'AI Systems & NLP Engineer',
+    specialization: ['Natural Language Processing', 'Intent Extraction', 'Multimodal Dialogue', 'Vector Indexing'],
+    bio: 'Researched and built the semantic understanding engine, designing intent classification pipelines and contextual disambiguation models for natural student-institution conversations.',
+    avatarSeed: 'aashuthosh',
+    github: 'https://github.com',
+    linkedin: 'https://linkedin.com',
+    email: 'mailto:aashuthosh@clara-ai.edu',
+  },
+  {
+    id: 'c2',
+    name: 'ADITHYA N C',
+    role: 'Full-Stack & Systems Interface',
+    specialization: ['Interactive Web Systems', 'Component Architecture', 'Client State Machines', 'Responsive UX'],
+    bio: 'Crafted the front-end kiosk and web client interface architecture, implementing smooth spatial rendering, real-time UI components, and accessible interaction models.',
+    avatarSeed: 'adithya',
+    github: 'https://github.com',
+    linkedin: 'https://linkedin.com',
+    email: 'mailto:adithya@clara-ai.edu',
+  },
+  {
+    id: 'c3',
+    name: 'CHINMAYI SHASTRY L',
+    role: 'Knowledge RAG & Data Systems',
+    specialization: ['Retrieval-Augmented Generation', 'Document Ingestion', 'Knowledge Graphs', 'Database Schemas'],
+    bio: 'Engineered the zero-hallucination institutional RAG framework, structuring institutional bylaws, faculty rosters, and campus timetables into low-latency semantic embeddings.',
+    avatarSeed: 'chinmayi',
+    github: 'https://github.com',
+    linkedin: 'https://linkedin.com',
+    email: 'mailto:chinmayi@clara-ai.edu',
+  },
+  {
+    id: 'c4',
+    name: 'DHANUSH S BABU',
+    role: 'Real-Time Infrastructure & Voice',
+    specialization: ['WebSocket Protocols', 'WebRTC Kiosk Streaming', 'Speech-to-Text Pipeline', 'Audio Latency Tuning'],
+    bio: 'Architected the streaming bi-directional WebSocket and WebRTC layer, powering live receptionist video escalation and high-speed streaming neural voice synthesis.',
+    avatarSeed: 'dhanush',
+    github: 'https://github.com',
+    linkedin: 'https://linkedin.com',
+    email: 'mailto:dhanush@clara-ai.edu',
+  },
+  {
+    id: 'c5',
+    name: 'M NAVEEN KUMAR',
+    role: 'Lead Architect & Core AI Engineer',
+    specialization: ['Full-Stack AI Architecture', 'Multi-Agent Orchestration', 'Institutional Integration', 'System Performance'],
+    bio: 'Led the overarching system design, cognitive architecture, and end-to-end integration connecting campus infrastructure, appointment management, and conversational intelligence.',
+    avatarSeed: 'naveen',
+    github: 'https://github.com',
+    linkedin: 'https://linkedin.com',
+    email: 'mailto:naveen@clara-ai.edu',
+  },
+];
+
+export const PROJECT_GUIDE: ProjectGuide = {
+  name: 'DR. NAGASHREE N',
+  role: 'Project Guide / Academic Mentor',
+  department: 'Department of Computer Science & Engineering',
+  institution: 'School of Computing & Artificial Intelligence',
+  description:
+    'Provided foundational academic guidance, architectural review, and institutional insight throughout the research, design, and deployment of the CLARA conversational intelligence platform.',
+  quote:
+    'True institutional AI doesn’t replace humanity—it elevates hospitality, connects communities, and makes complex organizations effortlessly accessible to everyone.',
+  avatarSeed: 'nagashree',
+};
+
 export const CREATORS: Creator[] = [
   {
     name: 'Naveen Kumar M',
@@ -452,3 +544,4 @@ export const CREATORS: Creator[] = [
     avatarSeed: 'clara-core'
   }
 ];
+
